@@ -1,0 +1,13 @@
+{
+  "dependencies": [
+    "langchain",
+    "langchain-openai",
+    "langgraph",
+    "curl_cffi",
+    "bs4"
+  ],
+  "graphs": {
+    "linkedin_agent": "./agent3.py:app"
+  },
+  "env": ".env"
+}

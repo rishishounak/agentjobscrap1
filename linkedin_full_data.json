@@ -1,0 +1,23 @@
+[
+    {
+        "company": "PwC India",
+        "title": "Data Engineer",
+        "location": "Bengaluru, Karnataka, India",
+        "date_posted": "1 week ago",
+        "description": "Line of Service -\nAdvisory\nSpecialization -\nData, Analytics & AI\nManagement Level -\nSenior Associate\nRole -\nAWS, Python, Pyspark, SQL, Snowflake / Redshift\nLocation\n- Bengaluru\nJob Description & Summary:\nA career within Data and Analytics services will provide you with the opportunity to help organisations uncover enterprise insights and drive business results using smarter data analytics. We focus on a collection of organisational technology capabilities, including business intelligence, data m..."
+    },
+    {
+        "company": "Capgemini",
+        "title": "Data Engineer",
+        "location": "Pune District, Maharashtra, India",
+        "date_posted": "2 weeks ago",
+        "description": "We are looking for a skilled\nDBT Developer\nto design, build, and maintain scalable data models using DBT. The role focuses on transforming raw data into trusted, analytics-ready datasets that support business intelligence, reporting, and advanced analytics.\nLocations: PAN India\nKey Responsibilities\nDesign, develop, and maintain\nDBT models\nfor transforming data in the warehouse\nImplement\ndata transformations, tests, documentation, and version control\nusing DBT best practices\nCollaborate with data..."
+    },
+    {
+        "company": "Capgemini",
+        "title": "Data Engineer",
+        "location": "Bengaluru, Karnataka, India",
+        "date_posted": "2 weeks ago",
+        "description": "Open to Work : Pune, Mumbai, Hyderabad, Bengaluru, Chennai, Coimbatore\nChoosing Capgemini means choosing a company where you will be empowered to shape your career in the way you\u2019d like, where you\u2019ll be supported and inspired by a collaborative community of colleagues around the world, and where you\u2019ll be able to reimagine what\u2019s possible. Join us and help the world\u2019s leading organizations unlock the value of technology and build a more sustainable, more inclusive world.\nYour Role\nStrong custome..."
+    }
+]
